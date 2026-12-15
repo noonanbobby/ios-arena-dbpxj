@@ -3,10 +3,56 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Arena dbpxj</title>
+  <title>PassMint — Passport &amp; ID Photo Studio</title>
+  <style>
+    :root { --bg:#080e1a; --card:#131d31; --text:#f4f7fe; --muted:#9fb0c9; --mint:#10b981; --mint2:#34daa6; --border:rgba(255,255,255,0.10); }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,sans-serif; background:radial-gradient(circle at top,#11263d 0%,var(--bg) 55%); color:var(--text); line-height:1.6; }
+    .wrap { max-width:780px; margin:0 auto; padding:44px 20px 64px; }
+    .badge { display:inline-block; padding:6px 12px; border-radius:999px; background:rgba(16,185,129,0.16); color:var(--mint2); font-size:12px; font-weight:700; letter-spacing:.6px; border:1px solid rgba(52,218,166,0.35); }
+    h1 { font-size:40px; line-height:1.12; margin:16px 0 12px; letter-spacing:-0.02em; }
+    p.lead { color:var(--muted); font-size:18px; margin:0 0 28px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; margin:24px 0 32px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:18px; padding:20px; }
+    .card h3 { margin:0 0 6px; font-size:16px; color:var(--mint2); }
+    .card p { margin:0; font-size:14px; color:var(--muted); }
+    .links { display:flex; flex-wrap:wrap; gap:12px; margin-top:24px; }
+    a.btn { display:inline-block; padding:12px 18px; border-radius:12px; text-decoration:none; font-weight:700; font-size:14px; color:var(--text); background:var(--card); border:1px solid var(--border); }
+    a.btn.primary { background:linear-gradient(135deg,var(--mint2),var(--mint)); color:#041510; border:none; }
+    footer { margin-top:44px; padding-top:20px; border-top:1px solid var(--border); color:var(--muted); font-size:13px; }
+    a { color:var(--mint2); }
+  </style>
 </head>
 <body>
-  <h1>Arena dbpxj</h1>
-  <p>Legal and support pages placeholder.</p>
+  <div class="wrap">
+    <span class="badge">100% ON-DEVICE APPLE VISION AI</span>
+    <h1>PassMint: Passport &amp; ID Photo</h1>
+    <p class="lead">Create official biometric passport, visa, Green Card, and ID photos at home in seconds. Remove messy backgrounds locally on your iPhone and print 6 exact 2&times;2&quot; copies on a single 4&times;6&quot; sheet.</p>
+
+    <div class="grid">
+      <div class="card">
+        <h3>25+ Official Formats</h3>
+        <p>US 2&times;2&quot; Passport &amp; DS-160 Visa, UK &amp; EU Schengen 35&times;45mm, Canada 50&times;70mm, Baby Passport, Green Card, and LinkedIn headshots.</p>
+      </div>
+      <div class="card">
+        <h3>Zero Cloud Uploads</h3>
+        <p>Biometric face alignment, background removal, and 300 DPI print rendering happen strictly on your iPhone. Data Not Collected.</p>
+      </div>
+      <div class="card">
+        <h3>4&times;6&quot; Retail Print Sheets</h3>
+        <p>Export crisp 300 DPI JPEGs and print-ready PDFs with corner cut guides to print 6 photos for ~$0.39 instead of $16.99 at the counter.</p>
+      </div>
+    </div>
+
+    <div class="links">
+      <a class="btn primary" href="./support.html">Support &amp; Print Guide</a>
+      <a class="btn" href="./privacy.html">Privacy Policy</a>
+      <a class="btn" href="./terms.html">Terms of Use</a>
+    </div>
+
+    <footer>
+      &copy; 2026 PassMint (Tandem App Dev). Questions? Email <a href="mailto:support@tandemappdev.com">support@tandemappdev.com</a>.
+    </footer>
+  </div>
 </body>
 </html>
